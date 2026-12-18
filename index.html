@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090a0e">
+  <meta name="description" content="DongDayChina — Không gian giải trí và phần mềm được tuyển chọn.">
+  <title>DongDayChina — Trang chủ</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="DongDayChina trang chủ">
+      <span class="brand-mark">D</span>
+      <span>DongDay<span class="brand-accent">China</span></span>
+    </a>
+    <nav class="nav" aria-label="Điều hướng chính">
+      <a href="#gioi-thieu">Giới Thiệu</a>
+      <a href="#dich-vu">Khám phá</a>
+      <a href="https://dongdaychina.github.io/iptv/">Giải trí</a>
+      <a href="https://dongdaychina.github.io/software/">Phần mềm</a>
+    </nav>
+    <a class="header-link" href="#dich-vu">Khám phá <span>↗</span></a>
+    <button class="menu-toggle" aria-label="Mở menu" aria-expanded="false">☰</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <div class="eyebrow"><span class="status-dot"></span> CHÀO MỪNG ĐẾN VỚI KHÔNG GIAN SỐ</div>
+        <h1>Mọi thứ bạn cần,<br><span>trong một nơi.</span></h1>
+        <p class="hero-copy">Khám phá thế giới giải trí và những phần mềm hữu ích được tuyển chọn từ DongDayChina.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#dich-vu">Khám phá ngay <span>↗</span></a>
+          <a class="btn btn-quiet" href="#gioi-thieu">Tìm hiểu thêm</a>
+        </div>
+        <div class="hero-meta">
+          <span><i></i> Giải trí</span><span><i></i> Phần mềm</span><span><i></i> Công nghệ</span>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="glass-card card-back"><span class="mini-label">DONGDAYCHINA</span><div class="back-lines"></div></div>
+        <div class="glass-card card-front">
+          <div class="card-top"><span class="live-dot"></span><span>YOUR DIGITAL SPACE</span><span class="dots">•••</span></div>
+          <div class="big-d">D</div>
+          <div class="card-bottom"><strong>DongDayChina</strong><span>Explore something new.</span></div>
+        </div>
+        <div class="float-chip chip-one">✦ &nbsp; Khám phá</div>
+        <div class="float-chip chip-two">▶ &nbsp; Giải trí</div>
+      </div>
+    </section>
+
+    <section class="intro section-wrap" id="gioi-thieu">
+      <div class="section-kicker">01 / GIỚI THIỆU</div>
+      <div class="intro-grid">
+        <h2>Một điểm đến.<br><span>Nhiều trải nghiệm.</span></h2>
+        <p>DongDayChina là nơi tập hợp các dự án, tiện ích và nội dung số. Từ giải trí đến phần mềm, mọi thứ được sắp xếp rõ ràng để bạn dễ dàng tìm thấy điều mình cần.</p>
+      </div>
+    </section>
+
+    <section class="services section-wrap" id="dich-vu">
+      <div class="section-heading">
+        <div><div class="section-kicker">02 / KHÁM PHÁ</div><h2>Chọn điểm đến <span>của bạn.</span></h2></div>
+        <p>Truy cập nhanh các khu vực<br>trong hệ sinh thái DongDayChina.</p>
+      </div>
+      <div class="service-grid">
+        <a class="service-card entertainment" href="https://dongdaychina.github.io/iptv/">
+          <div class="service-icon">▶</div><div class="card-number">01</div>
+          <div class="service-content"><div class="service-tag">GIẢI TRÍ & IPTV</div><h3>Giải trí</h3><p>Khám phá nội dung giải trí và trải nghiệm xem trực tuyến.</p><span class="card-cta">Khám phá ngay <b>↗</b></span></div>
+          <div class="card-glow"></div>
+        </a>
+        <a class="service-card software" href="https://dongdaychina.github.io/software/">
+          <div class="service-icon">⌘</div><div class="card-number">02</div>
+          <div class="service-content"><div class="service-tag">ỨNG DỤNG & TIỆN ÍCH</div><h3>Phần mềm</h3><p>Tìm và tải những ứng dụng, công cụ hữu ích.</p><span class="card-cta">Đến kho phần mềm <b>↗</b></span></div>
+          <div class="card-glow"></div>
+        </a>
+      </div>
+    </section>
+    <section class="about-strip section-wrap">
+      <div class="strip-mark">D.</div><div><div class="section-kicker">DONGDAYCHINA</div><h2>Không ngừng khám phá<br><span>những điều mới mẻ.</span></h2></div>
+      <a href="#gioi-thieu" class="round-link" aria-label="Về giới thiệu">↑</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand" href="./"><span class="brand-mark">D</span><span>DongDay<span class="brand-accent">China</span></span></a>
+    <span>© <span id="year"></span> DongDayChina. All rights reserved.</span>
+    <a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Lên đầu trang ↑</a>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
